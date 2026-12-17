@@ -32,3 +32,54 @@ while user_int>=number11:
 
 
 
+# Let's practice Nested Loopssss------>
+
+for row in range(3):
+    for column in range(3):
+        print("*", end=" ")
+    print()
+    
+#2. How Does It Work?
+#1. The outer loop starts its first iteration.
+#2. The inner loop executes completely.
+#3. After the inner loop finishes, the outer loop moves to its next iteration.
+#4. The inner loop runs again from the beginning.
+#5. This process continues until the outer loop finishes.
+
+
+
+    
+for row in range(0, 6):
+    for column in range(row):
+        print("*", end=" ")
+    print()
+    
+    
+n = 5
+
+for row in range(1, n + 1):
+    for space in range(n - row):
+        print(" ", end="")
+
+    for column in range(2 * row - 1):
+        print("*", end="")
+
+    print()
+    
+#Explanation:
+#There are two inner loops:
+#1. Space Loop: Prints spaces before the stars to align the pyramid.
+#2. Star Loop: Prints an odd number of stars in each row.
+#Row	Spaces	Stars
+#1	4	1
+#2	3	3
+#3	2	5
+#4	1	7
+#5	0	9
+
+
+#Remember:
+#- Outer loop → Controls rows.
+#- First inner loop → Controls spaces.
+#- Second inner loop → Controls stars.
+#Logic: Every new row has one less space and two more stars.
