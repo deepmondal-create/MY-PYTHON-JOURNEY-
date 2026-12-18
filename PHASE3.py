@@ -1,0 +1,117 @@
+# in phqse we are going  to make string related questions 
+message= " I am a boy "
+
+print(message.lower())
+print(message.upper())
+print(message.replace("boy","gay"))
+print(len(message))
+
+name="DEEP"
+score=95
+print(f"{name} scored  {score}in the exam")
+#It is used to insert variables and expressions directly inside a string using curly braces {}.
+name = "Asha"
+score = 92
+print(f"{name} scored {score} marks.")
+
+#let's dive into lists and tuples----->
+
+subjects=["Math","Physics","Chemistry"]
+subjects.append("computer application")
+print(subjects)
+print(subjects[0])
+
+subjects.extend(["biology","history"])
+print(subjects)
+
+#extend() is used to add multiple elements from another
+
+
+#insert() is used to add an element at a specific position.
+subjects.insert(2,"geography")
+print(subjects)
+
+#remove() deletes the first occurrence of a specified value.
+#remove() removes an element by VALUE, not by index.
+
+numbers = [10, 20, 30, 40, 50]
+numbers.remove(30)
+print(numbers)
+
+# 4. pop()
+
+# STATEMENT:
+# pop() removes an element from a list and returns it.
+# If no index is specified, it removes the last element.
+
+# SYNTAX:
+# list.pop(index)
+
+# EXAMPLE:
+numbers = [10, 20, 30, 40, 50]
+numbers.pop(2)
+print(numbers)
+
+# OUTPUT:
+# [10, 20, 40, 50]
+
+
+# 5. sort()
+
+# STATEMENT:
+# sort() arranges list elements in ascending order by default.
+
+# SYNTAX:
+# list.sort()
+
+# EXAMPLE:
+numbers = [50, 10, 40, 20, 30]
+numbers.sort()
+print(numbers)
+
+# OUTPUT:
+# [10, 20, 30, 40, 50]
+
+
+# 6. reverse()
+
+# STATEMENT:
+# reverse() reverses the existing order of list elements.
+
+# SYNTAX:
+# list.reverse()
+
+# EXAMPLE:
+numbers = [10, 20, 30, 40, 50]
+numbers.reverse()
+print(numbers)
+
+# OUTPUT:
+# [50, 40, 30, 20, 10]
+
+
+# 7. LIST SLICING
+
+# STATEMENT:
+# Slicing is used to extract a specific portion of a list.
+
+# SYNTAX:
+# list[start : stop : step]
+
+# EXAMPLE:
+numbers = [10, 20, 30, 40, 50, 60]
+print(numbers[1:4])
+
+# OUTPUT:
+# [20, 30, 40]
+
+# start = Starting index (included)
+# stop  = Ending index (excluded)
+# step  = Number of positions to jump
+
+# ADDITIONAL EXAMPLES:
+
+print(numbers[:3])    # [10, 20, 30]
+print(numbers[2:])    # [30, 40, 50, 60]
+print(numbers[::2])   # [10, 30, 50]
+print(numbers[::-1])  # [60, 50, 40, 30, 20, 10]
