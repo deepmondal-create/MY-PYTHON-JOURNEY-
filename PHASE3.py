@@ -115,3 +115,36 @@ print(numbers[:3])    # [10, 20, 30]
 print(numbers[2:])    # [30, 40, 50, 60]
 print(numbers[::2])   # [10, 30, 50]
 print(numbers[::-1])  # [60, 50, 40, 30, 20, 10]
+
+#A tuple is an ordered collection that cannot be changed after creation.
+cordinates= (10,20)
+print(cordinates[0])
+#  if we try to change it is not possible 
+#print(cordinates.replace(10,20))  #AttributeError: 'tuple' object has no attribute 'replace'
+
+# sets ;; duplicate values are removed 
+sets={1,1,2,2,2,3,3,3,3,4,5,5,6,}
+print(sets)   ## duplicate values are removed
+
+dictionaries={"name":"Deep","Score":92}
+print(dictionaries["name"])
+dictionaries["grade"]="A"
+
+print(dictionaries["grade"])
+print(dictionaries["name"])
+print(dictionaries["Score"])
+print(dictionaries)
+#A dictionary stores key-value pairs. Learn keys(), values(), items(), get(), update() and safe key access
+
+
+# Comprehensions
+squares = [number ** 2 for number in range(1, 6)]
+print(squares)
+
+# Practice tasks
+#• Count the frequency of each character in a sentence.
+#• Remove duplicate items from a list.
+#• Find the largest and smallest number in a list.
+#• Store student names and marks in a dictionary.
+
+#01. Count the frequency of each character in a sentence.
