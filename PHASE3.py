@@ -148,3 +148,35 @@ print(squares)
 #• Store student names and marks in a dictionary.
 
 #01. Count the frequency of each character in a sentence.
+
+text= "I am learning python from beginning"
+
+frequency={}
+for char in text:
+    if char in frequency:
+        frequency[char] +=1
+    else:
+        frequency[char]=1
+        
+print(frequency)
+
+# 02. • Remove duplicate items from a list.
+
+my_list=[1,2,3,4,4,5,5,6,4,6,4,4,4,4,4,4,5,4,7,4,4,4,4,4,1,6,7]
+
+new_list=list(set(my_list))
+print(new_list)
+
+#another method _____
+ 
+my_list=[1,2,3,4,4,5,5,6,4,6,4,4,4,4,4,4,5,4,7,4,4,4,4,4,1,6,7]
+new_list2=[]
+
+for item in my_list:
+    if item not in new_list2:
+        new_list2.append(item)
+        
+        
+        
+print(new_list2)
+
